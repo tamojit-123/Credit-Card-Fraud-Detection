@@ -1,0 +1,4 @@
+label,note,test_rows,test_frauds,test_prevalence,pr_auc,precision,recall,f1
+LEAKY_smote_before_split_xgb,INTENTIONALLY LEAKY: StandardScaler + SMOTE fit on full data before 60/20/20 random split; evaluated on resampled test set at threshold=0.5,62316,5665,0.09091,0.9992,0.9939,0.97,0.9818
+SAFE_random_xgb_smote,Leakage-safe random split: StandardScaler + SMOTE fit on train only,56745,95,0.00167,0.8405,0.7962,0.8126,0.7807
+SAFE_chronological_xgb_smote,Leakage-safe chronological split: StandardScaler + SMOTE fit on train only,56745,74,0.0013,0.7695,0.7746,0.7432,0.7586
