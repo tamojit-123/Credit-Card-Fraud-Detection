@@ -1,17 +1,29 @@
-# Credit Card Fraud detectection
+# Credit Card Fraud Detection
 
-![xenonstack-credit-card-fraud-detection](https://user-images.githubusercontent.com/40804626/104849866-19ad4000-5912-11eb-95e5-de2b5e240d01.png)
+A re-evaluation of my 2019 project: how much do model results and rankings change
+when the evaluation reflects time order, the real class ratio and the cost of errors?
 
+## Run
 
-## Credit Card Fraud Detection Using Machine Learning With Python And TensorFlow
+1. Download `creditcard.csv` from https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+2. `pip install -r requirements.txt`
+3. `python fraud_pipeline.py --data creditcard.csv --out results`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Protocol
 
-### Deliverable 
+- Exact duplicate rows are removed.
+- 60/20/20 train, validation, test: chronological, and stratified random (5 seeds).
+- Scaling and SMOTE are fitted on training data only.
+- The alert threshold is chosen on validation data by cost, then applied once to test.
+- Cost = amount of missed fraud + review cost per alert (5 EUR is an assumption).
 
-[Credit Card Fraud detectection](https://iobriefs.netlify.app/credit-card-fraud-detection)
+## Limitations
 
-[Reaserch Gate Paper](https://www.researchgate.net/publication/337591236_Credit_Card_Fraud_Detection_Using_Machine_Learning_With_Python)
+- The data covers about two days, so long-term drift and realistic label delay cannot be studied.
+- V1 to V28 are anonymised PCA components, and how that PCA was fitted is unknown to me.
+- There are very few frauds in each test set, so intervals are wide.
 
-Support 🙏
+## Credits
+
+- Dataset: Machine Learning Group, Universite Libre de Bruxelles (see the Kaggle page for terms).
+- Earlier exploratory notebooks adapted from public Kaggle work are credited in `ATTRIBUTION.md`.

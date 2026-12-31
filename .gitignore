@@ -1,0 +1,5 @@
+creditcard.csv
+.venv/
+__pycache__/
+*.pyc
+fraud_research_fix.zip
