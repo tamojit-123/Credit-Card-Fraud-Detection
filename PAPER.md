@@ -1,8 +1,8 @@
 # Do Model and Imbalance Conclusions Change Under Chronological and Cost-Sensitive Evaluation? A Leakage-Safe Re-Evaluation of Credit Card Fraud Detection
 
 **Author:** Tamojit Das  
-**Repository:** Credit-Card-Fraud-Detection (`research-v2` branch)  
-**Prior Report:** Das (2019), `doi:10.13140/RG.2.2.22851.35361/1`
+**Repository:** Credit-Card-Fraud-Detection (`master` branch)  
+**Prior Report:** Tamojit Das (2019), `doi:10.13140/RG.2.2.22851.35361/1` (author's own prior report)
 
 ---
 
@@ -204,7 +204,7 @@ On the deduplicated ULB credit card dataset, *how* you evaluate changes *what* y
 1. Bahnsen, A. C., Aouada, D., Stojanovic, A., & Ottersten, B. (2016). Feature engineering strategies for credit card fraud detection. *Expert Systems with Applications*. `doi:10.1016/j.eswa.2015.12.030`.
 2. Chawla, N. V., Bowyer, K. W., Hall, L. O., & Kegelmeyer, W. P. (2002). SMOTE: Synthetic minority over-sampling technique. *Journal of Artificial Intelligence Research*, 16, 321–357. `doi:10.1613/jair.953`.
 3. Dal Pozzolo, A., Boracchi, G., Caelen, O., Alippi, C., & Bontempi, G. (2018). Credit card fraud detection: A realistic modeling and a novel learning strategy. *IEEE Transactions on Neural Networks and Learning Systems*, 29(8), 3784–3797. `doi:10.1109/TNNLS.2017.2736643`.
-4. Das, T. (2019). *Credit Card Fraud Detection Using Machine Learning With Python*. ResearchGate. `doi:10.13140/RG.2.2.22851.35361/1`.
+4. Das, T. (2019). *Credit Card Fraud Detection Using Machine Learning With Python*. ResearchGate. `doi:10.13140/RG.2.2.22851.35361/1`. *(Author's own prior report — Tamojit Das.)*
 5. Hayat, K., & Magnier, B. (2025). Data leakage and deceptive performance: A critical examination of credit card fraud detection methodologies. *Mathematics*, 13(16), 2563. `doi:10.3390/math13162563`.
 6. Kapoor, S., & Narayanan, A. (2023). Leakage and the reproducibility crisis in machine-learning-based science. *Patterns*. `doi:10.1016/j.patter.2023.100804`.
 7. Lundberg, S. M., & Lee, S.-I. (2017). A unified approach to interpreting model predictions. *Advances in Neural Information Processing Systems (NeurIPS)*.
